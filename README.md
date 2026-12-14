@@ -1,4 +1,4 @@
-# CBT-AI - Kelompok ...
+# CBT-AI - Kelompok Cicih dan Fitri
 
 ## Deskripsi
 Aplikasi Computer Based Test berbasis web untuk ujian pilihan ganda dan esai.
@@ -46,5 +46,6 @@ Tim Pengembang
 Pembayaran hanya simulasi. Seluruh data dan PIN fiktif.
 
 ## Anggota Kelompok
-Cicih Paramita    (6726600025) - Main python - Otentikasi python
-Fitri Khaerunnisa (6726600026) - Modul bank soal - Ujian dan Penilaian
+Cicih Paramita    (6726600025) - Html - Css -Javascript
+Fitri Khaerunnisa (6726600026) - Python - csv
+Seluruh anggota bekerja sesuai dengan jobdesk tetapi saling membantu dikarenakan selama proses pembuatan seringkali ditemukan error dan berusaha agar website dapat berjalan maksimal.
