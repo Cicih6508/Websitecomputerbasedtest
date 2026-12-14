@@ -1,0 +1,8 @@
+id_soal,id_dosen,jenis,pertanyaan,opsi_a,opsi_b,opsi_c,opsi_d,kunci,bobot
+1,D01,PG,Fungsi bawaan Python untuk membaca input dari pengguna?,print(),input(),len(),int(),B,10
+2,D01,PG,Tipe data untuk bilangan desimal adalah?,int,str,float,bool,C,10
+3,D01,PG,Kata kunci perulangan dengan jumlah iterasi yang diketahui?,for,if,def,try,A,10
+4,D01,ESAI,Jelaskan perbedaan perulangan for dan while!,,,,,,20
+5,D02,PG,Struktur data yang menyimpan pasangan kunci dan nilai?,list,tuple,dictionary,set,C,10
+6,D02,PG,Modul bawaan Python untuk membaca berkas CSV?,csv,json,math,random,A,10
+7,D02,ESAI,Mengapa exception handling penting dalam sebuah program?,,,,,,20
